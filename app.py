@@ -122,28 +122,36 @@ else:
 
 with st.expander("How does the comparison work?"):
     st.write(
-        "Standard CLIP embeds the whole sentence. Paired prompts start with the subject and move away "
-        "from the same subject pictured with the excluded object. Each number is a gallery index."
+        "Standard CLIP embeds the whole sentence. Direct subtraction penalizes similarity to "
+        "the excluded object. Paired prompts move away from the subject pictured with that object."
     )
     st.caption(
-        "Saved COCO128 benchmark at weight 0.5, independent of your search and uploads."
+        "Saved experiment · 121 queries on 5,000 COCO val2017 images. These numbers do not score your uploads."
     )
-    with Path(__file__).with_name("objects.csv").open() as f:
-        rows = list(csv.DictReader(f))
+    folder = Path(__file__).parent / "validation"
+    with (folder / "summary.csv").open() as f:
+        data = list(csv.DictReader(f))
+    nearest = min(
+        {float(r["weight"]) for r in data if r["weight"]},
+        key=lambda x: (abs(x - weight), x),
+    )
+    st.write(
+        f"Nearest tested weight **{nearest:g}**  ·  Active search weight **{weight:g}**"
+    )
     table = []
-    for method in dict.fromkeys(r["method"] for r in rows):
-        group = [r for r in rows if r["method"] == method]
+    for r in data:
+        if r["weight"] and float(r["weight"]) != nearest:
+            continue
         table.append(
             {
-                "Method": method,
-                **{
-                    title: f"{sum(float(r[k]) for r in group) / len(group):.2%}"
-                    for k, title in [
-                        ("precision", "Precision@5"),
-                        ("recall", "Recall@5"),
-                        ("violations", "Violation rate@5"),
-                    ]
-                },
+                "Method": {
+                    "Exclusion score": "Direct subtraction",
+                    "Include only": "Subject alone",
+                }.get(r["method"], r["method"]),
+                "Precision@5": f"{float(r['precision']):.2%}",
+                "Recall@5": f"{float(r['recall']):.2%}",
+                "Violation rate@5": f"{float(r['violations']):.2%}",
             }
         )
     st.table(table)
+    st.image((folder / "weights.svg").read_text(encoding="utf-8"), width="stretch")

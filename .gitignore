@@ -10,3 +10,7 @@ __pycache__/
 *.h5
 *.pt
 !objects.csv
+
+data/
+.ipynb_checkpoints/
+!validation/*.csv
