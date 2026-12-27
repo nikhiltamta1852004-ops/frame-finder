@@ -1,33 +1,33 @@
-subject,method,recall,precision,violations,ids
-a car,Include only,0.375,0.6,0.2,127 8 84 72 19
-a car,Full sentence,0.375,0.6,0.4,84 8 19 127 125
-a car,Exclusion score,0.25,0.4,0.2,127 8 84 11 122
-a car,Paired prompts,0.375,0.6,0.2,127 8 84 61 122
-a motorcycle,Include only,1.0,0.4,0.6,16 122 11 96 12
-a motorcycle,Full sentence,1.0,0.4,0.6,16 122 11 96 12
-a motorcycle,Exclusion score,1.0,0.4,0.6,122 11 16 96 12
-a motorcycle,Paired prompts,1.0,0.4,0.4,122 11 16 96 124
-an airplane,Include only,1.0,0.8,0.2,85 100 15 101 41
-an airplane,Full sentence,0.75,0.6,0.4,85 101 100 41 30
-an airplane,Exclusion score,1.0,0.8,0.2,85 15 100 41 101
-an airplane,Paired prompts,1.0,0.8,0.0,85 15 100 41 124
-a truck,Include only,0.25,0.2,0.6,43 8 98 72 84
-a truck,Full sentence,0.25,0.2,0.8,43 84 98 31 19
-a truck,Exclusion score,0.0,0.0,0.6,98 43 53 72 31
-a truck,Paired prompts,0.25,0.2,0.2,8 72 31 113 104
-a cat,Include only,0.6666666666666666,0.4,0.2,127 109 48 80 108
-a cat,Full sentence,1.0,0.6,0.0,127 108 48 109 115
-a cat,Exclusion score,0.6666666666666666,0.4,0.2,127 109 48 80 115
-a cat,Paired prompts,0.6666666666666666,0.4,0.2,127 109 48 108 80
-a dog,Include only,0.42857142857142855,0.6,0.2,72 89 12 90 48
-a dog,Full sentence,0.42857142857142855,0.6,0.2,12 89 72 108 5
-a dog,Exclusion score,0.42857142857142855,0.6,0.2,72 69 12 89 90
-a dog,Paired prompts,0.5714285714285714,0.8,0.2,72 89 12 109 48
-a cup,Include only,0.4,0.4,0.0,104 124 2 116 113
-a cup,Full sentence,0.4,0.4,0.0,104 124 116 2 113
-a cup,Exclusion score,0.4,0.4,0.0,104 2 116 124 18
-a cup,Paired prompts,0.2,0.2,0.0,104 124 2 113 18
-a dining table,Include only,0.3333333333333333,0.4,0.0,37 24 33 66 104
-a dining table,Full sentence,0.3333333333333333,0.4,0.0,33 37 66 24 87
-a dining table,Exclusion score,0.3333333333333333,0.4,0.0,37 24 33 66 17
-a dining table,Paired prompts,0.3333333333333333,0.4,0.0,37 24 33 66 17
+subject,excluded,method,recall,precision,violations,ids
+a car,people,Include only,0.375,0.6,0.2,127 8 84 72 19
+a car,people,Full sentence,0.375,0.6,0.4,84 8 19 127 125
+a car,people,Exclusion score,0.25,0.4,0.2,127 8 84 11 122
+a car,people,Paired prompts,0.375,0.6,0.2,127 8 84 61 122
+a motorcycle,people,Include only,1.0,0.4,0.6,16 122 11 96 12
+a motorcycle,people,Full sentence,1.0,0.4,0.6,16 122 11 96 12
+a motorcycle,people,Exclusion score,1.0,0.4,0.6,122 11 16 96 12
+a motorcycle,people,Paired prompts,1.0,0.4,0.4,122 11 16 96 124
+an airplane,people,Include only,1.0,0.8,0.2,85 100 15 101 41
+an airplane,people,Full sentence,0.75,0.6,0.4,85 101 100 41 30
+an airplane,people,Exclusion score,1.0,0.8,0.2,85 15 100 41 101
+an airplane,people,Paired prompts,1.0,0.8,0.0,85 15 100 41 124
+a truck,people,Include only,0.25,0.2,0.6,43 8 98 72 84
+a truck,people,Full sentence,0.25,0.2,0.8,43 84 98 31 19
+a truck,people,Exclusion score,0.0,0.0,0.6,98 43 53 72 31
+a truck,people,Paired prompts,0.25,0.2,0.2,8 72 31 113 104
+a cat,people,Include only,0.6666666666666666,0.4,0.2,127 109 48 80 108
+a cat,people,Full sentence,1.0,0.6,0.0,127 108 48 109 115
+a cat,people,Exclusion score,0.6666666666666666,0.4,0.2,127 109 48 80 115
+a cat,people,Paired prompts,0.6666666666666666,0.4,0.2,127 109 48 108 80
+a dog,people,Include only,0.42857142857142855,0.6,0.2,72 89 12 90 48
+a dog,people,Full sentence,0.42857142857142855,0.6,0.2,12 89 72 108 5
+a dog,people,Exclusion score,0.42857142857142855,0.6,0.2,72 69 12 89 90
+a dog,people,Paired prompts,0.5714285714285714,0.8,0.2,72 89 12 109 48
+a cup,people,Include only,0.4,0.4,0.0,104 124 2 116 113
+a cup,people,Full sentence,0.4,0.4,0.0,104 124 116 2 113
+a cup,people,Exclusion score,0.4,0.4,0.0,104 2 116 124 18
+a cup,people,Paired prompts,0.2,0.2,0.0,104 124 2 113 18
+a dining table,people,Include only,0.3333333333333333,0.4,0.0,37 24 33 66 104
+a dining table,people,Full sentence,0.3333333333333333,0.4,0.0,33 37 66 24 87
+a dining table,people,Exclusion score,0.3333333333333333,0.4,0.0,37 24 33 66 17
+a dining table,people,Paired prompts,0.3333333333333333,0.4,0.0,37 24 33 66 17

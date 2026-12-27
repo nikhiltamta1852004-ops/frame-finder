@@ -9,3 +9,4 @@ __pycache__/
 !results.csv
 *.h5
 *.pt
+!objects.csv

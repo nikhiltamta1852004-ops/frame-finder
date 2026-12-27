@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312">
+<rect width="960" height="312" rx="18" fill="#f5f8fb"/>
+<g font-family="Arial,sans-serif" fill="#152a40" font-size="17">
+<text x="30" y="40" font-weight="bold" font-size="23">What appeared in the top five?   /   605 result slots per method</text>
+<circle cx="37" cy="77" r="7" fill="#00796b"/>
+<text x="52" y="83" >Correct match</text>
+<circle cx="257" cy="77" r="7" fill="#d9e2ed"/>
+<text x="272" y="83" >Neither object labelled</text>
+<circle cx="582" cy="77" r="7" fill="#c24136"/>
+<text x="597" y="83" >Excluded object present</text>
+<text x="30" y="129" >Full sentence</text>
+<rect x="213" y="106" width="140.83305785123966" height="35" fill="#00796b"/>
+<text x="283.41652892561984" y="129" text-anchor="middle" fill="white" font-weight="bold">119</text>
+<rect x="353.8330578512397" y="106" width="372.79338842975204" height="35" fill="#d9e2ed"/>
+<text x="540.2297520661157" y="129" text-anchor="middle" fill="#152a40" font-weight="bold">315</text>
+<rect x="726.6264462809918" y="106" width="202.37355371900827" height="35" fill="#c24136"/>
+<text x="827.8132231404959" y="129" text-anchor="middle" fill="white" font-weight="bold">171</text>
+<text x="30" y="178" >Subject only</text>
+<rect x="213" y="155" width="159.76859504132233" height="35" fill="#00796b"/>
+<text x="292.88429752066116" y="178" text-anchor="middle" fill="white" font-weight="bold">135</text>
+<rect x="372.7685950413223" y="155" width="465.10413223140495" height="35" fill="#d9e2ed"/>
+<text x="605.3206611570248" y="178" text-anchor="middle" fill="#152a40" font-weight="bold">393</text>
+<rect x="837.8727272727273" y="155" width="91.12727272727273" height="35" fill="#c24136"/>
+<text x="883.4363636363637" y="178" text-anchor="middle" fill="white" font-weight="bold">77</text>
+<text x="30" y="227" >Direct subtraction</text>
+<rect x="213" y="204" width="175.15371900826446" height="35" fill="#00796b"/>
+<text x="300.57685950413224" y="227" text-anchor="middle" fill="white" font-weight="bold">148</text>
+<rect x="388.1537190082645" y="204" width="482.85619834710747" height="35" fill="#d9e2ed"/>
+<text x="629.5818181818182" y="227" text-anchor="middle" fill="#152a40" font-weight="bold">408</text>
+<rect x="871.009917355372" y="204" width="57.990082644628096" height="35" fill="#c24136"/>
+<text x="900.004958677686" y="227" text-anchor="middle" fill="white" font-weight="bold">49</text>
+<text x="30" y="276" >Paired prompts</text>
+<rect x="213" y="253" width="146.7504132231405" height="35" fill="#00796b"/>
+<text x="286.37520661157026" y="276" text-anchor="middle" fill="white" font-weight="bold">124</text>
+<rect x="359.7504132231405" y="253" width="523.0942148760331" height="35" fill="#d9e2ed"/>
+<text x="621.297520661157" y="276" text-anchor="middle" fill="#152a40" font-weight="bold">442</text>
+<rect x="882.8446280991736" y="253" width="46.155371900826445" height="35" fill="#c24136"/>
+<text x="905.9223140495868" y="276" text-anchor="middle" fill="white" font-weight="bold">39</text>
+</g></svg>

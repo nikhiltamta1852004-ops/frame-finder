@@ -1,0 +1,485 @@
+subject,excluded,method,recall,precision,violations,ids
+a car,an airplane,Include only,0.3,0.6,0.0,127 8 84 72 19
+a car,an airplane,Full sentence,0.0,0.0,1.0,41 100 85 101 15
+a car,an airplane,Exclusion score,0.2,0.4,0.0,127 8 84 16 11
+a car,an airplane,Paired prompts,0.2,0.4,0.0,127 8 84 104 11
+a car,a bus,Include only,0.3,0.6,0.2,127 8 84 72 19
+a car,a bus,Full sentence,0.1,0.2,0.6,84 125 98 8 72
+a car,a bus,Exclusion score,0.2,0.4,0.0,127 16 8 122 11
+a car,a bus,Paired prompts,0.2,0.4,0.0,127 8 122 16 11
+a car,a truck,Include only,0.125,0.2,0.4,127 8 84 72 19
+a car,a truck,Full sentence,0.125,0.2,0.4,84 8 127 72 19
+a car,a truck,Exclusion score,0.125,0.2,0.2,127 11 8 84 16
+a car,a truck,Paired prompts,0.25,0.4,0.2,127 8 84 11 61
+a car,a traffic light,Include only,0.3,0.6,0.0,127 8 84 72 19
+a car,a traffic light,Full sentence,0.2,0.4,0.2,8 61 19 84 11
+a car,a traffic light,Exclusion score,0.1,0.2,0.0,127 84 72 122 11
+a car,a traffic light,Paired prompts,0.2,0.4,0.0,127 72 84 122 8
+an airplane,a car,Include only,1.0,0.6,0.4,85 100 15 101 41
+an airplane,a car,Full sentence,0.6666666666666666,0.4,0.6,85 100 101 41 30
+an airplane,a car,Exclusion score,1.0,0.6,0.4,85 15 100 101 41
+an airplane,a car,Paired prompts,1.0,0.6,0.2,85 124 15 30 101
+a bus,a car,Include only,1.0,0.6,0.0,84 98 125 72 31
+a bus,a car,Full sentence,1.0,0.6,0.2,84 98 125 8 72
+a bus,a car,Exclusion score,1.0,0.6,0.0,84 98 125 72 31
+a bus,a car,Paired prompts,1.0,0.6,0.0,84 98 125 72 31
+a truck,a traffic light,Include only,0.3333333333333333,0.2,0.2,43 8 98 72 84
+a truck,a traffic light,Full sentence,0.6666666666666666,0.4,0.4,8 61 98 43 19
+a truck,a traffic light,Exclusion score,0.0,0.0,0.2,72 53 98 84 43
+a truck,a traffic light,Paired prompts,0.0,0.0,0.2,72 53 43 84 113
+a bench,a book,Include only,0.3333333333333333,0.2,0.2,93 56 8 113 24
+a bench,a book,Full sentence,0.3333333333333333,0.2,0.4,93 56 8 24 23
+a bench,a book,Exclusion score,0.6666666666666666,0.4,0.2,93 56 20 113 24
+a bench,a book,Paired prompts,0.6666666666666666,0.4,0.2,56 93 113 20 24
+a dog,a frisbee,Include only,0.42857142857142855,0.6,0.2,72 89 12 90 48
+a dog,a frisbee,Full sentence,0.14285714285714285,0.2,0.6,69 48 86 54 50
+a dog,a frisbee,Exclusion score,0.42857142857142855,0.6,0.0,72 12 89 90 108
+a dog,a frisbee,Paired prompts,0.42857142857142855,0.6,0.0,72 89 12 90 108
+a handbag,an umbrella,Include only,0.0,0.0,0.0,104 5 113 124 8
+a handbag,an umbrella,Full sentence,0.0,0.0,0.0,113 104 5 8 44
+a handbag,an umbrella,Exclusion score,0.0,0.0,0.0,5 113 79 124 104
+a handbag,an umbrella,Paired prompts,0.0,0.0,0.0,124 113 104 5 79
+a handbag,a cup,Include only,0.0,0.0,0.2,104 5 113 124 8
+a handbag,a cup,Full sentence,0.0,0.0,0.2,104 5 2 113 124
+a handbag,a cup,Exclusion score,0.14285714285714285,0.2,0.0,5 44 99 81 8
+a handbag,a cup,Paired prompts,0.0,0.0,0.0,113 124 5 8 73
+a handbag,a chair,Include only,0.0,0.0,0.0,104 5 113 124 8
+a handbag,a chair,Full sentence,0.0,0.0,0.0,124 5 113 8 107
+a handbag,a chair,Exclusion score,0.0,0.0,0.0,5 0 44 48 104
+a handbag,a chair,Paired prompts,0.0,0.0,0.0,113 104 5 8 48
+a handbag,a potted plant,Include only,0.0,0.0,0.0,104 5 113 124 8
+a handbag,a potted plant,Full sentence,0.0,0.0,0.2,2 5 8 104 50
+a handbag,a potted plant,Exclusion score,0.14285714285714285,0.2,0.0,113 5 51 75 99
+a handbag,a potted plant,Paired prompts,0.0,0.0,0.0,113 79 124 73 5
+a tie,a backpack,Include only,0.5,0.4,0.2,83 68 104 34 78
+a tie,a backpack,Full sentence,0.5,0.4,0.2,83 68 34 104 84
+a tie,a backpack,Exclusion score,0.5,0.4,0.2,83 68 104 78 34
+a tie,a backpack,Paired prompts,0.25,0.2,0.2,104 83 68 66 78
+a frisbee,a dog,Include only,0.6666666666666666,0.4,0.4,69 54 111 48 30
+a frisbee,a dog,Full sentence,0.6666666666666666,0.4,0.4,69 54 48 86 111
+a frisbee,a dog,Exclusion score,1.0,0.6,0.2,69 54 111 120 30
+a frisbee,a dog,Paired prompts,0.6666666666666666,0.4,0.2,54 69 111 75 30
+a sports ball,a baseball bat,Include only,0.5,0.4,0.2,75 77 111 54 88
+a sports ball,a baseball bat,Full sentence,0.25,0.2,0.4,111 54 88 102 75
+a sports ball,a baseball bat,Exclusion score,0.75,0.6,0.0,77 75 69 63 30
+a sports ball,a baseball bat,Paired prompts,0.75,0.6,0.0,77 75 63 30 69
+a sports ball,a baseball glove,Include only,0.5,0.4,0.2,75 77 111 54 88
+a sports ball,a baseball glove,Full sentence,0.0,0.0,0.6,86 111 88 60 54
+a sports ball,a baseball glove,Exclusion score,0.75,0.6,0.0,75 77 69 63 54
+a sports ball,a baseball glove,Paired prompts,0.75,0.6,0.0,75 77 63 30 54
+a sports ball,a tennis racket,Include only,0.3333333333333333,0.2,0.4,75 77 111 54 88
+a sports ball,a tennis racket,Full sentence,0.0,0.0,0.8,75 77 105 97 111
+a sports ball,a tennis racket,Exclusion score,0.6666666666666666,0.4,0.0,63 88 30 35 60
+a sports ball,a tennis racket,Paired prompts,0.6666666666666666,0.4,0.0,63 88 60 30 35
+a bottle,a wine glass,Include only,0.0,0.0,0.4,104 55 46 124 50
+a bottle,a wine glass,Full sentence,0.0,0.0,0.4,46 55 104 124 2
+a bottle,a wine glass,Exclusion score,0.0,0.0,0.0,104 113 108 8 121
+a bottle,a wine glass,Paired prompts,0.0,0.0,0.0,104 124 113 50 121
+a bottle,a cup,Include only,0.25,0.2,0.2,104 55 46 124 50
+a bottle,a cup,Full sentence,0.25,0.2,0.2,104 55 46 124 2
+a bottle,a cup,Exclusion score,0.25,0.2,0.2,55 46 104 50 109
+a bottle,a cup,Paired prompts,0.25,0.2,0.2,104 55 124 50 46
+a bottle,a bowl,Include only,0.3333333333333333,0.2,0.0,104 55 46 124 50
+a bottle,a bowl,Full sentence,0.3333333333333333,0.2,0.0,104 124 55 46 64
+a bottle,a bowl,Exclusion score,0.3333333333333333,0.2,0.0,104 46 55 121 109
+a bottle,a bowl,Paired prompts,0.0,0.0,0.0,104 55 121 50 8
+a bottle,a chair,Include only,0.0,0.0,0.2,104 55 46 124 50
+a bottle,a chair,Full sentence,0.25,0.2,0.2,104 46 124 55 126
+a bottle,a chair,Exclusion score,0.0,0.0,0.2,55 104 46 48 39
+a bottle,a chair,Paired prompts,0.0,0.0,0.0,104 55 121 50 48
+a bottle,a dining table,Include only,0.0,0.0,0.2,104 55 46 124 50
+a bottle,a dining table,Full sentence,0.0,0.0,0.4,104 46 33 55 124
+a bottle,a dining table,Exclusion score,0.0,0.0,0.2,55 104 50 46 48
+a bottle,a dining table,Paired prompts,0.0,0.0,0.0,104 55 50 124 113
+a bottle,an oven,Include only,0.25,0.2,0.0,104 55 46 124 50
+a bottle,an oven,Full sentence,0.25,0.2,0.0,104 55 46 124 118
+a bottle,an oven,Exclusion score,0.25,0.2,0.0,104 46 55 109 50
+a bottle,an oven,Paired prompts,0.25,0.2,0.0,104 55 124 50 46
+a bottle,a refrigerator,Include only,0.25,0.2,0.0,104 55 46 124 50
+a bottle,a refrigerator,Full sentence,0.5,0.4,0.0,104 124 126 46 17
+a bottle,a refrigerator,Exclusion score,0.25,0.2,0.0,46 55 104 50 109
+a bottle,a refrigerator,Paired prompts,0.25,0.2,0.0,104 55 50 46 124
+a wine glass,a bottle,Include only,0.3333333333333333,0.2,0.2,55 104 46 2 66
+a wine glass,a bottle,Full sentence,0.3333333333333333,0.2,0.2,55 46 104 2 124
+a wine glass,a bottle,Exclusion score,0.3333333333333333,0.2,0.2,55 46 104 66 2
+a wine glass,a bottle,Paired prompts,0.3333333333333333,0.2,0.2,55 104 46 66 124
+a wine glass,a cup,Include only,0.6666666666666666,0.4,0.2,55 104 46 2 66
+a wine glass,a cup,Full sentence,0.6666666666666666,0.4,0.2,55 46 104 2 66
+a wine glass,a cup,Exclusion score,0.6666666666666666,0.4,0.2,55 46 104 66 94
+a wine glass,a cup,Paired prompts,0.6666666666666666,0.4,0.2,55 104 46 66 124
+a wine glass,a chair,Include only,0.3333333333333333,0.2,0.2,55 104 46 2 66
+a wine glass,a chair,Full sentence,0.3333333333333333,0.2,0.2,55 46 104 124 66
+a wine glass,a chair,Exclusion score,0.6666666666666666,0.4,0.2,55 46 104 2 49
+a wine glass,a chair,Paired prompts,0.3333333333333333,0.2,0.2,55 104 46 2 66
+a cup,a handbag,Include only,0.25,0.4,0.0,104 124 2 116 113
+a cup,a handbag,Full sentence,0.25,0.4,0.2,104 116 124 23 2
+a cup,a handbag,Exclusion score,0.25,0.4,0.0,104 116 2 124 55
+a cup,a handbag,Paired prompts,0.25,0.4,0.0,104 124 2 113 116
+a cup,a bottle,Include only,0.25,0.4,0.0,104 124 2 116 113
+a cup,a bottle,Full sentence,0.25,0.4,0.2,104 55 124 46 116
+a cup,a bottle,Exclusion score,0.375,0.6,0.0,116 104 2 124 23
+a cup,a bottle,Paired prompts,0.25,0.4,0.0,104 124 2 113 116
+a cup,a wine glass,Include only,0.25,0.4,0.0,104 124 2 116 113
+a cup,a wine glass,Full sentence,0.125,0.2,0.4,104 55 46 2 124
+a cup,a wine glass,Exclusion score,0.375,0.6,0.0,113 116 104 124 23
+a cup,a wine glass,Paired prompts,0.25,0.4,0.0,124 104 113 2 116
+a cup,a fork,Include only,0.2857142857142857,0.4,0.0,104 124 2 116 113
+a cup,a fork,Full sentence,0.2857142857142857,0.4,0.4,104 18 57 116 124
+a cup,a fork,Exclusion score,0.2857142857142857,0.4,0.0,104 2 124 116 113
+a cup,a fork,Paired prompts,0.14285714285714285,0.2,0.0,104 124 2 113 72
+a cup,a knife,Include only,0.2857142857142857,0.4,0.0,104 124 2 116 113
+a cup,a knife,Full sentence,0.2857142857142857,0.4,0.2,104 18 116 124 23
+a cup,a knife,Exclusion score,0.2857142857142857,0.4,0.0,104 2 116 124 113
+a cup,a knife,Paired prompts,0.2857142857142857,0.4,0.0,104 124 2 113 116
+a cup,a spoon,Include only,0.125,0.2,0.2,104 124 2 116 113
+a cup,a spoon,Full sentence,0.125,0.2,0.4,104 124 116 23 18
+a cup,a spoon,Exclusion score,0.125,0.2,0.2,104 2 113 116 124
+a cup,a spoon,Paired prompts,0.125,0.2,0.2,104 124 113 2 116
+a cup,a bowl,Include only,0.25,0.4,0.0,104 124 2 116 113
+a cup,a bowl,Full sentence,0.25,0.4,0.0,104 124 2 116 18
+a cup,a bowl,Exclusion score,0.375,0.6,0.0,104 116 2 23 18
+a cup,a bowl,Paired prompts,0.25,0.4,0.0,104 124 113 2 116
+a cup,a pizza,Include only,0.2857142857142857,0.4,0.0,104 124 2 116 113
+a cup,a pizza,Full sentence,0.2857142857142857,0.4,0.4,71 104 82 124 116
+a cup,a pizza,Exclusion score,0.2857142857142857,0.4,0.0,104 2 113 116 124
+a cup,a pizza,Paired prompts,0.14285714285714285,0.2,0.0,104 124 2 113 3
+a cup,a cake,Include only,0.25,0.4,0.0,104 124 2 116 113
+a cup,a cake,Full sentence,0.125,0.2,0.4,104 18 124 23 2
+a cup,a cake,Exclusion score,0.25,0.4,0.0,104 116 2 55 124
+a cup,a cake,Paired prompts,0.125,0.2,0.0,104 124 113 2 54
+a cup,a chair,Include only,0.3333333333333333,0.4,0.0,104 124 2 116 113
+a cup,a chair,Full sentence,0.3333333333333333,0.4,0.2,124 104 116 113 33
+a cup,a chair,Exclusion score,0.3333333333333333,0.4,0.0,104 2 116 55 48
+a cup,a chair,Paired prompts,0.3333333333333333,0.4,0.0,104 2 124 113 116
+a cup,a potted plant,Include only,0.25,0.4,0.2,104 124 2 116 113
+a cup,a potted plant,Full sentence,0.25,0.4,0.2,2 104 124 116 8
+a cup,a potted plant,Exclusion score,0.25,0.4,0.0,104 116 113 124 18
+a cup,a potted plant,Paired prompts,0.125,0.2,0.0,104 124 113 111 54
+a cup,a dining table,Include only,0.3333333333333333,0.2,0.2,104 124 2 116 113
+a cup,a dining table,Full sentence,0.3333333333333333,0.2,0.4,104 116 124 2 33
+a cup,a dining table,Exclusion score,0.3333333333333333,0.2,0.0,104 124 48 2 55
+a cup,a dining table,Paired prompts,0.3333333333333333,0.2,0.0,104 124 113 2 54
+a fork,a cup,Include only,0.3333333333333333,0.2,0.4,104 8 57 54 47
+a fork,a cup,Full sentence,0.3333333333333333,0.2,0.4,104 8 47 3 57
+a fork,a cup,Exclusion score,0.3333333333333333,0.2,0.2,57 8 47 3 54
+a fork,a cup,Paired prompts,0.0,0.0,0.4,57 8 54 104 3
+a fork,a knife,Include only,0.25,0.2,0.2,104 8 57 54 47
+a fork,a knife,Full sentence,0.5,0.4,0.2,57 104 47 8 18
+a fork,a knife,Exclusion score,0.25,0.2,0.2,104 3 57 8 47
+a fork,a knife,Paired prompts,0.25,0.2,0.0,104 8 3 57 54
+a fork,a spoon,Include only,0.25,0.2,0.2,104 8 57 54 47
+a fork,a spoon,Full sentence,0.5,0.4,0.2,57 47 104 8 18
+a fork,a spoon,Exclusion score,0.25,0.2,0.0,8 57 104 3 17
+a fork,a spoon,Paired prompts,0.25,0.2,0.0,104 8 54 57 3
+a fork,a bowl,Include only,0.25,0.2,0.2,104 8 57 54 47
+a fork,a bowl,Full sentence,0.25,0.2,0.2,57 47 104 8 64
+a fork,a bowl,Exclusion score,0.0,0.0,0.0,8 3 31 104 1
+a fork,a bowl,Paired prompts,0.0,0.0,0.0,104 8 3 54 17
+a fork,a carrot,Include only,0.25,0.2,0.2,104 8 57 54 47
+a fork,a carrot,Full sentence,0.0,0.0,0.2,57 104 48 3 54
+a fork,a carrot,Exclusion score,0.25,0.2,0.0,8 47 3 104 32
+a fork,a carrot,Paired prompts,0.25,0.2,0.0,104 8 3 47 124
+a fork,a pizza,Include only,0.5,0.4,0.0,104 8 57 54 47
+a fork,a pizza,Full sentence,0.0,0.0,0.8,21 71 82 104 118
+a fork,a pizza,Exclusion score,0.25,0.2,0.0,57 104 3 32 8
+a fork,a pizza,Paired prompts,0.25,0.2,0.0,104 57 3 113 8
+a fork,a chair,Include only,0.5,0.4,0.0,104 8 57 54 47
+a fork,a chair,Full sentence,0.5,0.4,0.0,47 8 104 57 124
+a fork,a chair,Exclusion score,0.5,0.4,0.0,57 47 110 54 3
+a fork,a chair,Paired prompts,0.25,0.2,0.0,57 104 54 3 8
+a fork,a dining table,Include only,0.6666666666666666,0.4,0.0,104 8 57 54 47
+a fork,a dining table,Full sentence,0.3333333333333333,0.2,0.0,104 57 17 8 24
+a fork,a dining table,Exclusion score,0.3333333333333333,0.2,0.0,54 3 8 48 47
+a fork,a dining table,Paired prompts,0.3333333333333333,0.2,0.0,3 8 54 104 57
+a knife,a cup,Include only,0.0,0.0,0.2,54 81 104 8 111
+a knife,a cup,Full sentence,0.0,0.0,0.2,104 54 18 81 78
+a knife,a cup,Exclusion score,0.25,0.2,0.0,54 81 24 17 58
+a knife,a cup,Paired prompts,0.0,0.0,0.0,54 81 8 111 61
+a knife,a fork,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a fork,Full sentence,0.0,0.0,0.4,57 78 18 104 54
+a knife,a fork,Exclusion score,0.0,0.0,0.0,54 81 89 111 24
+a knife,a fork,Paired prompts,0.0,0.0,0.0,54 81 111 104 89
+a knife,a spoon,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a spoon,Full sentence,0.0,0.0,0.2,47 54 78 104 18
+a knife,a spoon,Exclusion score,0.2,0.2,0.0,54 81 17 111 8
+a knife,a spoon,Paired prompts,0.0,0.0,0.0,54 81 104 8 111
+a knife,a pizza,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a pizza,Full sentence,0.0,0.0,0.8,71 21 82 36 54
+a knife,a pizza,Exclusion score,0.0,0.0,0.0,54 81 104 24 57
+a knife,a pizza,Paired prompts,0.0,0.0,0.0,54 57 104 48 81
+a knife,a cake,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a cake,Full sentence,0.0,0.0,0.4,18 78 76 104 81
+a knife,a cake,Exclusion score,0.0,0.0,0.0,54 81 24 111 48
+a knife,a cake,Paired prompts,0.0,0.0,0.0,54 61 57 8 111
+a knife,a chair,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a chair,Full sentence,0.2,0.2,0.0,81 54 24 124 17
+a knife,a chair,Exclusion score,0.0,0.0,0.0,54 57 48 111 81
+a knife,a chair,Paired prompts,0.0,0.0,0.0,54 57 48 111 104
+a knife,a dining table,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a dining table,Full sentence,0.25,0.2,0.0,24 104 17 58 18
+a knife,a dining table,Exclusion score,0.0,0.0,0.0,54 81 48 111 61
+a knife,a dining table,Paired prompts,0.0,0.0,0.0,54 111 48 8 81
+a knife,a microwave,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,a microwave,Full sentence,0.0,0.0,0.4,17 54 47 104 58
+a knife,a microwave,Exclusion score,0.0,0.0,0.0,54 81 48 24 109
+a knife,a microwave,Paired prompts,0.0,0.0,0.0,54 8 81 48 61
+a knife,an oven,Include only,0.0,0.0,0.0,54 81 104 8 111
+a knife,an oven,Full sentence,0.2,0.2,0.4,17 54 58 81 47
+a knife,an oven,Exclusion score,0.0,0.0,0.0,54 81 104 34 48
+a knife,an oven,Paired prompts,0.0,0.0,0.0,54 104 111 8 48
+a knife,a book,Include only,0.0,0.0,0.2,54 81 104 8 111
+a knife,a book,Full sentence,0.0,0.0,0.2,104 81 54 8 24
+a knife,a book,Exclusion score,0.0,0.0,0.4,54 48 81 17 111
+a knife,a book,Paired prompts,0.0,0.0,0.2,54 57 17 111 48
+a spoon,a cup,Include only,0.3333333333333333,0.2,0.2,124 104 54 47 48
+a spoon,a cup,Full sentence,0.3333333333333333,0.2,0.2,104 124 47 48 54
+a spoon,a cup,Exclusion score,0.3333333333333333,0.2,0.2,47 64 54 109 21
+a spoon,a cup,Paired prompts,0.0,0.0,0.2,124 54 104 64 48
+a spoon,a fork,Include only,0.0,0.0,0.2,124 104 54 47 48
+a spoon,a fork,Full sentence,0.0,0.0,0.4,57 104 47 64 78
+a spoon,a fork,Exclusion score,0.0,0.0,0.0,124 48 89 64 104
+a spoon,a fork,Paired prompts,0.0,0.0,0.0,124 54 104 48 64
+a spoon,a knife,Include only,0.0,0.0,0.2,124 104 54 47 48
+a spoon,a knife,Full sentence,0.0,0.0,0.2,47 104 124 64 54
+a spoon,a knife,Exclusion score,0.0,0.0,0.2,124 47 104 64 48
+a spoon,a knife,Paired prompts,0.0,0.0,0.0,124 104 48 54 64
+a spoon,a bowl,Include only,0.3333333333333333,0.2,0.0,124 104 54 47 48
+a spoon,a bowl,Full sentence,0.3333333333333333,0.2,0.0,124 47 104 64 48
+a spoon,a bowl,Exclusion score,0.0,0.0,0.0,109 104 68 54 8
+a spoon,a bowl,Paired prompts,0.0,0.0,0.0,104 54 124 8 48
+a spoon,broccoli,Include only,0.3333333333333333,0.2,0.0,124 104 54 47 48
+a spoon,broccoli,Full sentence,0.0,0.0,0.6,64 0 124 110 104
+a spoon,broccoli,Exclusion score,0.3333333333333333,0.2,0.0,3 104 54 55 47
+a spoon,broccoli,Paired prompts,0.0,0.0,0.0,124 104 54 3 48
+a spoon,a carrot,Include only,0.3333333333333333,0.2,0.0,124 104 54 47 48
+a spoon,a carrot,Full sentence,0.0,0.0,0.2,48 64 104 54 57
+a spoon,a carrot,Exclusion score,0.3333333333333333,0.2,0.0,47 124 55 104 24
+a spoon,a carrot,Paired prompts,0.3333333333333333,0.2,0.0,124 104 47 8 55
+a bowl,a bottle,Include only,0.16666666666666666,0.2,0.0,124 57 104 113 123
+a bowl,a bottle,Full sentence,0.16666666666666666,0.2,0.0,124 104 55 57 64
+a bowl,a bottle,Exclusion score,0.3333333333333333,0.4,0.0,57 124 110 123 47
+a bowl,a bottle,Paired prompts,0.16666666666666666,0.2,0.0,124 57 113 123 47
+a bowl,a cup,Include only,0.0,0.0,0.4,124 57 104 113 123
+a bowl,a cup,Full sentence,0.0,0.0,0.4,124 57 104 2 47
+a bowl,a cup,Exclusion score,0.14285714285714285,0.2,0.2,57 124 110 123 64
+a bowl,a cup,Paired prompts,0.14285714285714285,0.2,0.2,124 57 113 110 123
+a bowl,a fork,Include only,0.0,0.0,0.2,124 57 104 113 123
+a bowl,a fork,Full sentence,0.14285714285714285,0.2,0.4,57 124 110 64 47
+a bowl,a fork,Exclusion score,0.0,0.0,0.2,124 123 69 2 57
+a bowl,a fork,Paired prompts,0.0,0.0,0.2,124 57 123 113 2
+a bowl,a spoon,Include only,0.14285714285714285,0.2,0.0,124 57 104 113 123
+a bowl,a spoon,Full sentence,0.14285714285714285,0.2,0.2,124 57 64 47 104
+a bowl,a spoon,Exclusion score,0.14285714285714285,0.2,0.0,124 57 113 2 123
+a bowl,a spoon,Paired prompts,0.14285714285714285,0.2,0.0,124 57 113 123 2
+a bowl,broccoli,Include only,0.16666666666666666,0.2,0.0,124 57 104 113 123
+a bowl,broccoli,Full sentence,0.16666666666666666,0.2,0.6,64 124 57 110 0
+a bowl,broccoli,Exclusion score,0.16666666666666666,0.2,0.0,124 57 123 113 55
+a bowl,broccoli,Paired prompts,0.16666666666666666,0.2,0.0,124 57 113 104 123
+a bowl,a carrot,Include only,0.0,0.0,0.2,124 57 104 113 123
+a bowl,a carrot,Full sentence,0.0,0.0,0.2,57 124 48 64 104
+a bowl,a carrot,Exclusion score,0.0,0.0,0.2,124 123 57 113 2
+a bowl,a carrot,Paired prompts,0.0,0.0,0.2,124 57 113 123 2
+a bowl,a dining table,Include only,0.14285714285714285,0.2,0.0,124 57 104 113 123
+a bowl,a dining table,Full sentence,0.14285714285714285,0.2,0.2,124 57 37 104 2
+a bowl,a dining table,Exclusion score,0.14285714285714285,0.2,0.0,124 57 123 69 54
+a bowl,a dining table,Paired prompts,0.14285714285714285,0.2,0.0,124 57 123 113 54
+a bowl,an oven,Include only,0.16666666666666666,0.2,0.0,124 57 104 113 123
+a bowl,an oven,Full sentence,0.5,0.6,0.0,124 57 37 110 118
+a bowl,an oven,Exclusion score,0.16666666666666666,0.2,0.0,124 57 123 2 104
+a bowl,an oven,Paired prompts,0.16666666666666666,0.2,0.0,124 57 123 104 2
+a bowl,a sink,Include only,0.14285714285714285,0.2,0.0,124 57 104 113 123
+a bowl,a sink,Full sentence,0.14285714285714285,0.2,0.0,124 104 57 17 113
+a bowl,a sink,Exclusion score,0.2857142857142857,0.4,0.0,57 110 69 124 54
+a bowl,a sink,Paired prompts,0.2857142857142857,0.4,0.0,124 57 110 54 111
+a bowl,a refrigerator,Include only,0.16666666666666666,0.2,0.0,124 57 104 113 123
+a bowl,a refrigerator,Full sentence,0.16666666666666666,0.2,0.0,124 57 104 113 17
+a bowl,a refrigerator,Exclusion score,0.3333333333333333,0.4,0.0,124 57 110 123 69
+a bowl,a refrigerator,Paired prompts,0.3333333333333333,0.4,0.0,124 57 123 54 110
+a pizza,a fork,Include only,1.0,0.6,0.4,71 118 36 82 21
+a pizza,a fork,Full sentence,1.0,0.6,0.4,71 36 82 21 118
+a pizza,a fork,Exclusion score,1.0,0.6,0.4,71 36 82 118 21
+a pizza,a fork,Paired prompts,1.0,0.6,0.4,118 71 36 82 21
+a pizza,a knife,Include only,1.0,0.6,0.4,71 118 36 82 21
+a pizza,a knife,Full sentence,1.0,0.6,0.4,71 36 82 21 118
+a pizza,a knife,Exclusion score,1.0,0.6,0.4,71 118 82 36 21
+a pizza,a knife,Paired prompts,1.0,0.6,0.2,118 71 36 82 124
+a pizza,a chair,Include only,1.0,0.6,0.4,71 118 36 82 21
+a pizza,a chair,Full sentence,1.0,0.6,0.4,118 71 36 82 21
+a pizza,a chair,Exclusion score,1.0,0.6,0.4,71 36 82 21 118
+a pizza,a chair,Paired prompts,1.0,0.6,0.4,71 36 82 118 21
+a chair,a handbag,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a handbag,Full sentence,0.0,0.0,0.0,124 8 81 24 66
+a chair,a handbag,Exclusion score,0.0,0.0,0.0,124 24 93 66 118
+a chair,a handbag,Paired prompts,0.0,0.0,0.0,124 104 24 113 93
+a chair,a bottle,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a bottle,Full sentence,0.0,0.0,0.2,124 104 46 113 55
+a chair,a bottle,Exclusion score,0.0,0.0,0.0,124 24 118 66 93
+a chair,a bottle,Paired prompts,0.0,0.0,0.0,124 113 24 66 93
+a chair,a wine glass,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a wine glass,Full sentence,0.0,0.0,0.4,46 55 104 124 66
+a chair,a wine glass,Exclusion score,0.0,0.0,0.0,124 24 113 118 38
+a chair,a wine glass,Paired prompts,0.0,0.0,0.0,124 113 24 8 93
+a chair,a cup,Include only,0.0,0.0,0.2,124 104 66 24 113
+a chair,a cup,Full sentence,0.0,0.0,0.2,124 104 24 66 50
+a chair,a cup,Exclusion score,0.0,0.0,0.0,24 124 66 93 122
+a chair,a cup,Paired prompts,0.0,0.0,0.0,124 66 24 113 8
+a chair,a fork,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a fork,Full sentence,0.0,0.0,0.2,124 118 78 24 18
+a chair,a fork,Exclusion score,0.0,0.0,0.0,124 93 50 24 66
+a chair,a fork,Paired prompts,0.0,0.0,0.0,124 113 50 93 104
+a chair,a knife,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a knife,Full sentence,0.0,0.0,0.0,124 24 118 66 104
+a chair,a knife,Exclusion score,0.0,0.0,0.0,124 113 93 50 66
+a chair,a knife,Paired prompts,0.0,0.0,0.0,124 113 93 50 104
+a chair,a pizza,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a pizza,Full sentence,0.0,0.0,0.8,118 124 71 82 21
+a chair,a pizza,Exclusion score,0.0,0.0,0.0,124 113 24 93 66
+a chair,a pizza,Paired prompts,0.0,0.0,0.0,124 113 104 66 93
+a chair,a dining table,Include only,0.0,0.0,0.0,124 104 66 24 113
+a chair,a dining table,Full sentence,0.0,0.0,0.0,124 24 66 104 118
+a chair,a dining table,Exclusion score,0.0,0.0,0.0,124 93 50 113 122
+a chair,a dining table,Paired prompts,0.0,0.0,0.0,124 113 50 93 104
+a couch,a cat,Include only,0.3333333333333333,0.2,0.2,66 113 99 115 126
+a couch,a cat,Full sentence,0.3333333333333333,0.2,0.6,115 80 66 5 108
+a couch,a cat,Exclusion score,0.3333333333333333,0.2,0.0,99 113 24 56 66
+a couch,a cat,Paired prompts,0.3333333333333333,0.2,0.0,113 99 124 56 66
+a couch,a book,Include only,0.3333333333333333,0.2,0.4,66 113 99 115 126
+a couch,a book,Full sentence,0.3333333333333333,0.2,0.6,66 24 126 115 56
+a couch,a book,Exclusion score,0.6666666666666666,0.4,0.2,99 115 80 66 113
+a couch,a book,Paired prompts,0.3333333333333333,0.2,0.2,113 80 99 124 66
+a potted plant,a handbag,Include only,0.14285714285714285,0.2,0.0,2 50 124 64 104
+a potted plant,a handbag,Full sentence,0.14285714285714285,0.2,0.0,2 50 8 104 124
+a potted plant,a handbag,Exclusion score,0.14285714285714285,0.2,0.0,2 64 50 124 110
+a potted plant,a handbag,Paired prompts,0.14285714285714285,0.2,0.0,2 124 50 64 104
+a potted plant,a cup,Include only,0.14285714285714285,0.2,0.2,2 50 124 64 104
+a potted plant,a cup,Full sentence,0.14285714285714285,0.2,0.2,2 124 104 50 64
+a potted plant,a cup,Exclusion score,0.14285714285714285,0.2,0.0,2 50 64 8 124
+a potted plant,a cup,Paired prompts,0.14285714285714285,0.2,0.0,2 50 124 8 64
+a potted plant,a couch,Include only,0.16666666666666666,0.2,0.0,2 50 124 64 104
+a potted plant,a couch,Full sentence,0.16666666666666666,0.2,0.2,124 126 66 50 2
+a potted plant,a couch,Exclusion score,0.16666666666666666,0.2,0.0,2 64 50 104 124
+a potted plant,a couch,Paired prompts,0.16666666666666666,0.2,0.0,2 64 104 50 124
+a potted plant,a remote control,Include only,0.16666666666666666,0.2,0.0,2 50 124 64 104
+a potted plant,a remote control,Full sentence,0.16666666666666666,0.2,0.0,2 50 126 104 124
+a potted plant,a remote control,Exclusion score,0.16666666666666666,0.2,0.0,2 50 124 64 110
+a potted plant,a remote control,Paired prompts,0.16666666666666666,0.2,0.0,2 124 50 64 8
+a potted plant,a sink,Include only,0.14285714285714285,0.2,0.0,2 50 124 64 104
+a potted plant,a sink,Full sentence,0.14285714285714285,0.2,0.2,124 2 104 39 17
+a potted plant,a sink,Exclusion score,0.14285714285714285,0.2,0.0,2 64 50 8 121
+a potted plant,a sink,Paired prompts,0.14285714285714285,0.2,0.0,2 50 64 121 8
+a potted plant,a book,Include only,0.14285714285714285,0.2,0.0,2 50 124 64 104
+a potted plant,a book,Full sentence,0.14285714285714285,0.2,0.0,2 104 124 50 8
+a potted plant,a book,Exclusion score,0.14285714285714285,0.2,0.0,2 50 64 124 8
+a potted plant,a book,Paired prompts,0.14285714285714285,0.2,0.0,2 50 124 64 8
+a potted plant,a vase,Include only,0.0,0.0,0.2,2 50 124 64 104
+a potted plant,a vase,Full sentence,0.0,0.0,0.2,2 124 50 104 64
+a potted plant,a vase,Exclusion score,0.14285714285714285,0.2,0.2,64 50 8 2 23
+a potted plant,a vase,Paired prompts,0.0,0.0,0.2,2 50 124 64 8
+a dining table,a bottle,Include only,0.14285714285714285,0.2,0.2,37 24 33 66 104
+a dining table,a bottle,Full sentence,0.14285714285714285,0.2,0.4,104 46 24 37 33
+a dining table,a bottle,Exclusion score,0.14285714285714285,0.2,0.4,37 24 33 66 87
+a dining table,a bottle,Paired prompts,0.14285714285714285,0.2,0.2,37 24 33 66 94
+a dining table,a wine glass,Include only,0.14285714285714285,0.2,0.2,37 24 33 66 104
+a dining table,a wine glass,Full sentence,0.14285714285714285,0.2,0.4,46 104 66 37 33
+a dining table,a wine glass,Exclusion score,0.14285714285714285,0.2,0.2,37 24 33 87 118
+a dining table,a wine glass,Paired prompts,0.14285714285714285,0.2,0.2,37 24 33 66 118
+a dining table,a cup,Include only,0.3333333333333333,0.2,0.4,37 24 33 66 104
+a dining table,a cup,Full sentence,0.3333333333333333,0.2,0.6,37 33 104 24 116
+a dining table,a cup,Exclusion score,0.3333333333333333,0.2,0.2,37 24 33 66 94
+a dining table,a cup,Paired prompts,0.3333333333333333,0.2,0.2,37 24 33 66 58
+a dining table,a fork,Include only,0.14285714285714285,0.2,0.2,37 24 33 66 104
+a dining table,a fork,Full sentence,0.14285714285714285,0.2,0.4,37 24 33 104 57
+a dining table,a fork,Exclusion score,0.14285714285714285,0.2,0.2,37 24 33 94 117
+a dining table,a fork,Paired prompts,0.14285714285714285,0.2,0.2,37 33 24 66 94
+a dining table,a knife,Include only,0.2857142857142857,0.4,0.0,37 24 33 66 104
+a dining table,a knife,Full sentence,0.2857142857142857,0.4,0.2,24 37 33 17 66
+a dining table,a knife,Exclusion score,0.2857142857142857,0.4,0.0,37 33 24 66 94
+a dining table,a knife,Paired prompts,0.2857142857142857,0.4,0.0,37 33 66 24 124
+a dining table,a spoon,Include only,0.14285714285714285,0.2,0.2,37 24 33 66 104
+a dining table,a spoon,Full sentence,0.14285714285714285,0.2,0.2,24 37 33 104 66
+a dining table,a spoon,Exclusion score,0.14285714285714285,0.2,0.2,37 33 24 66 94
+a dining table,a spoon,Paired prompts,0.14285714285714285,0.2,0.2,37 33 66 24 104
+a dining table,a bowl,Include only,0.0,0.0,0.4,37 24 33 66 104
+a dining table,a bowl,Full sentence,0.0,0.0,0.6,37 24 124 33 57
+a dining table,a bowl,Exclusion score,0.0,0.0,0.4,24 37 33 94 66
+a dining table,a bowl,Paired prompts,0.0,0.0,0.4,37 33 24 66 94
+a dining table,a pizza,Include only,0.2857142857142857,0.4,0.0,37 24 33 66 104
+a dining table,a pizza,Full sentence,0.2857142857142857,0.4,0.4,37 118 71 33 24
+a dining table,a pizza,Exclusion score,0.2857142857142857,0.4,0.0,24 37 94 66 33
+a dining table,a pizza,Paired prompts,0.14285714285714285,0.2,0.0,37 57 104 24 66
+a dining table,a cake,Include only,0.25,0.4,0.0,37 24 33 66 104
+a dining table,a cake,Full sentence,0.25,0.4,0.2,37 18 33 104 24
+a dining table,a cake,Exclusion score,0.375,0.6,0.0,37 24 66 33 46
+a dining table,a cake,Paired prompts,0.25,0.4,0.0,37 24 66 33 57
+a dining table,a chair,Include only,0.2,0.2,0.2,37 24 33 66 104
+a dining table,a chair,Full sentence,0.2,0.2,0.2,37 24 33 66 124
+a dining table,a chair,Exclusion score,0.2,0.2,0.2,37 33 57 0 58
+a dining table,a chair,Paired prompts,0.2,0.2,0.2,37 33 24 66 104
+a remote control,a cat,Include only,0.6666666666666666,0.4,0.2,104 115 81 126 40
+a remote control,a cat,Full sentence,0.0,0.0,0.4,115 80 48 109 104
+a remote control,a cat,Exclusion score,0.6666666666666666,0.4,0.2,104 81 115 40 126
+a remote control,a cat,Paired prompts,0.6666666666666666,0.4,0.0,104 81 40 113 126
+a remote control,a book,Include only,0.6666666666666666,0.4,0.4,104 115 81 126 40
+a remote control,a book,Full sentence,0.3333333333333333,0.2,0.4,104 115 126 81 8
+a remote control,a book,Exclusion score,0.6666666666666666,0.4,0.2,115 81 104 40 48
+a remote control,a book,Paired prompts,0.6666666666666666,0.4,0.2,115 81 104 54 40
+an oven,a bottle,Include only,0.6666666666666666,0.4,0.0,118 17 58 113 47
+an oven,a bottle,Full sentence,0.6666666666666666,0.4,0.0,118 17 58 113 124
+an oven,a bottle,Exclusion score,0.6666666666666666,0.4,0.2,118 17 58 47 87
+an oven,a bottle,Paired prompts,0.6666666666666666,0.4,0.0,118 58 17 113 47
+an oven,a knife,Include only,0.3333333333333333,0.2,0.4,118 17 58 113 47
+an oven,a knife,Full sentence,0.3333333333333333,0.2,0.6,17 118 58 47 87
+an oven,a knife,Exclusion score,0.6666666666666666,0.4,0.2,118 17 58 26 113
+an oven,a knife,Paired prompts,0.3333333333333333,0.2,0.2,118 58 17 113 71
+an oven,a microwave,Include only,0.3333333333333333,0.2,0.4,118 17 58 113 47
+an oven,a microwave,Full sentence,0.3333333333333333,0.2,0.4,17 118 58 47 113
+an oven,a microwave,Exclusion score,0.3333333333333333,0.2,0.2,118 58 17 71 82
+an oven,a microwave,Paired prompts,0.3333333333333333,0.2,0.2,118 17 58 113 71
+an oven,a clock,Include only,0.3333333333333333,0.2,0.4,118 17 58 113 47
+an oven,a clock,Full sentence,0.3333333333333333,0.2,0.6,118 58 17 8 47
+an oven,a clock,Exclusion score,0.6666666666666666,0.4,0.2,118 17 58 87 37
+an oven,a clock,Paired prompts,0.3333333333333333,0.2,0.2,118 17 58 113 71
+a refrigerator,a bottle,Include only,0.3333333333333333,0.2,0.4,58 17 104 126 33
+a refrigerator,a bottle,Full sentence,0.3333333333333333,0.2,0.0,104 58 17 124 113
+a refrigerator,a bottle,Exclusion score,0.6666666666666666,0.4,0.2,58 17 47 118 33
+a refrigerator,a bottle,Paired prompts,0.6666666666666666,0.4,0.2,58 17 126 124 118
+a refrigerator,a clock,Include only,0.3333333333333333,0.2,0.2,58 17 104 126 33
+a refrigerator,a clock,Full sentence,0.0,0.0,0.6,8 58 17 121 126
+a refrigerator,a clock,Exclusion score,0.3333333333333333,0.2,0.2,58 17 53 33 38
+a refrigerator,a clock,Paired prompts,0.3333333333333333,0.2,0.2,58 17 104 124 33
+a book,a bench,Include only,0.0,0.0,0.2,104 124 8 121 56
+a book,a bench,Full sentence,0.0,0.0,0.4,56 93 106 8 24
+a book,a bench,Exclusion score,0.0,0.0,0.0,104 94 82 124 121
+a book,a bench,Paired prompts,0.25,0.2,0.0,104 124 121 126 94
+a book,a knife,Include only,0.25,0.2,0.0,104 124 8 121 56
+a book,a knife,Full sentence,0.25,0.2,0.0,104 18 24 81 78
+a book,a knife,Exclusion score,0.25,0.2,0.0,104 94 2 56 124
+a book,a knife,Paired prompts,0.25,0.2,0.0,104 124 121 56 2
+a book,a couch,Include only,0.25,0.2,0.0,104 124 8 121 56
+a book,a couch,Full sentence,0.25,0.2,0.2,66 126 24 124 104
+a book,a couch,Exclusion score,0.0,0.0,0.0,104 121 58 70 16
+a book,a couch,Paired prompts,0.0,0.0,0.0,104 121 124 8 106
+a book,a potted plant,Include only,0.25,0.2,0.0,104 124 8 121 56
+a book,a potted plant,Full sentence,0.25,0.2,0.2,104 2 8 124 126
+a book,a potted plant,Exclusion score,0.0,0.0,0.0,104 24 94 101 89
+a book,a potted plant,Paired prompts,0.0,0.0,0.0,104 121 94 65 113
+a book,a mouse,Include only,0.25,0.2,0.0,104 124 8 121 56
+a book,a mouse,Full sentence,0.0,0.0,0.2,104 126 124 115 127
+a book,a mouse,Exclusion score,0.25,0.2,0.0,104 56 8 118 121
+a book,a mouse,Paired prompts,0.25,0.2,0.0,104 121 56 8 124
+a book,a remote control,Include only,0.25,0.2,0.0,104 124 8 121 56
+a book,a remote control,Full sentence,0.25,0.2,0.2,104 115 8 126 67
+a book,a remote control,Exclusion score,0.25,0.2,0.0,2 23 124 104 118
+a book,a remote control,Paired prompts,0.0,0.0,0.0,124 104 121 2 93
+a clock,an oven,Include only,0.5,0.6,0.0,8 121 14 61 126
+a clock,an oven,Full sentence,0.6666666666666666,0.8,0.0,8 121 118 14 47
+a clock,an oven,Exclusion score,0.5,0.6,0.0,8 121 14 61 104
+a clock,an oven,Paired prompts,0.5,0.6,0.0,8 121 61 104 14
+a clock,a refrigerator,Include only,0.5,0.6,0.0,8 121 14 61 126
+a clock,a refrigerator,Full sentence,0.3333333333333333,0.4,0.2,8 121 58 126 124
+a clock,a refrigerator,Exclusion score,0.5,0.6,0.0,8 121 14 61 30
+a clock,a refrigerator,Paired prompts,0.5,0.6,0.0,8 121 61 14 30
+a teddy bear,a bed,Include only,0.5,0.4,0.2,119 90 117 91 5
+a teddy bear,a bed,Full sentence,0.25,0.2,0.2,5 117 119 12 72
+a teddy bear,a bed,Exclusion score,0.75,0.6,0.2,119 90 91 50 117
+a teddy bear,a bed,Paired prompts,0.75,0.6,0.0,119 90 91 78 50

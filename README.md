@@ -1,47 +1,90 @@
-# Frame Finder
-Search a photo collection using a subject and an optional exclusion. This independent, AI-assisted prototype takes its research question from [IIT Delhi’s image retrieval project list, project 13](https://col7364iitd.github.io/projects/). It covers a small pilot, with no course affiliation, training or publication claim.
+# Frame Finder · Negation-aware multimodal image retrieval
 
-## Run
+Search a photo collection for **a dog without a frisbee**. When pretrained CLIP received that whole sentence, three of the top five photos had a frisbee label and only one matched the request. Separating the subject and the exclusion returned three matches and zero frisbee labels with both adjusted rankings.
 
-On Windows with Python 3.12, open PowerShell in the extracted folder and run
+[Run locally](#run-locally) · [Search code](search.py) · [Benchmark](benchmark.py) · [Per-query results](objects.csv)
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
+## Which ranking works best?
 
-The first run needs internet for dependencies, model weights (~605 MB) and sample photos (~7 MB). The local app processes photos in Python. Use the sidebar to select up to 100 JPG or PNG files. Type “a dog” in Find and “people” in Exclude. The app accepts two fields and does not parse arbitrary logical expressions. Clear Exclude to run ordinary search. Try zero weight to check that the adjusted lists reproduce the subject-only order.
+On 121 object-exclusion queries, **direct subtraction** found the most correct images. **Paired prompts** returned the fewest images containing the unwanted object. Moving from direct subtraction to paired prompts prevented 10 violations but lost 24 correct matches.
 
-Run these commands in the same folder for tests and the benchmark. The benchmark replaces results.csv. IDs are zero-based positions in the alphabetically sorted gallery.
-```powershell
-.\.venv\Scripts\python.exe test_search.py
-.\.venv\Scripts\python.exe benchmark.py
-```
+![Breakdown of 605 result slots per method into matches, unrelated images and violations](comparison.svg)
 
-## Pilot
-Eight subjects from COCO128 have examples both with and without a person label. We exclude people in each search. Each method returns five images per query. A hit requires the subject label and no person label. Labels are used only for evaluation. Scores are averages across queries. Missing labels count as absent, so inspect the images too.
-
-|Method|Precision@5|Recall@5|Person label in top 5|
+| Ranking | Precision@5 ↑ | Recall@5 ↑ | Violation rate@5 ↓ |
 |---|---:|---:|---:|
-|Subject alone|47.5%|55.7%|25%|
-|Full sentence|47.5%|56.7%|30%|
-|Subtract excluded concept|42.5%|51.0%|25%|
-|Paired prompts|47.5%|55.0%|15%|
+| Full sentence (standard CLIP) | 19.67% | 22.19% | 28.26% |
+| Subject only | 22.31% | 25.23% | 12.73% |
+| Direct subtraction | **24.46%** | **27.72%** | 8.10% |
+| Paired prompts | 20.50% | 23.18% | **6.45%** |
 
-The paired method was added after seeing the first three results. This is an exploratory comparison on the same small collection. It needs independent validation on new subjects and exclusions. The dataset and weights are downloaded from their respective providers and remain subject to their terms.
+The gallery contains 128 COCO images. For every ordered pair of distinct non-person categories, the benchmark requires at least three images with the subject alone relative to the exclusion and two containing both objects. This produces 28 distinct subjects and 40 distinct exclusions. Labels select the queries and score results. They never enter the search index.
 
-## Method and limitations
-1. **What does CLIP do?** A pretrained image encoder and text encoder produce 512-dimensional vectors in a shared space. We normalize them to length one. Higher dot products imply stronger matches.
-2. **What did you change?** Let P represent “a dog”, E represent “people” and T represent “a dog with people”. The direct penalty searches with P − 0.5 E. The paired method uses P + 0.5(P − T). This pushes away from what changed when we added people to the description. This is a heuristic, not a detector.
-3. **Why FAISS?** IndexFlatIP computes exact inner products. Each query costs O(Nd) for N images and d dimensions. We encode the images once. NumPy would also work at this scale. No approximate-search speedup was measured.
-4. **What improved?** Against the full sentence, paired prompts gave six fewer person-labelled slots out of 40 and the same 19 correct hits. Mean recall fell 1.7 percentage points. Some irrelevant images replaced violations. In the airplane example the fifth paired result shows a toilet. In the cup query hits fell from two to one.
-5. **What would you do next?** Evaluate on held-out NegBench queries with multiple exclusion types, report uncertainty, and try reranking only candidates above a subject-relevance threshold.
+## Run locally
 
-## Sources
-- [OpenAI CLIP ViT-B/32](https://huggingface.co/openai/clip-vit-base-patch32)
-- [COCO128 via Ultralytics](https://docs.ultralytics.com/datasets/detect/coco128/)
-- [FAISS](https://github.com/facebookresearch/faiss)
-- [NegBench](https://negbench.github.io/) for further evaluation
+On Windows, install Python 3.12, download and extract the repository, then double-click **run.bat**. It creates a virtual environment, installs CPU dependencies and starts Streamlit on localhost. Alternatively, run these commands from the repository root.
 
-Test environment: Python 3.12, PyTorch 2.6 CPU, Transformers 4.52.4, FAISS CPU 1.16.1. Results can vary with library and model versions.
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python -m streamlit run app.py --server.address 127.0.0.1
+```
+
+On macOS or Linux, use Python 3.12 and run the following commands.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run app.py --server.address 127.0.0.1
+```
+
+The first search downloads [CLIP ViT-B/32](https://huggingface.co/openai/clip-vit-base-patch32) (~605 MB) and the [COCO128 sample](https://docs.ultralytics.com/datasets/detect/coco128/) (~7 MB). The app caches the model and sample index in memory. Set CLIP_PATH to a local Hugging Face model directory to reuse an existing download.
+
+1. Search for `a dog without a frisbee` and enable **Show all four rankings**.
+2. Set the exclusion weight to zero. Both adjusted rankings return to the subject-only order.
+3. Try `a car excluding a truck` or simply `a cat`. The parser supports one exclusion clause and standardizes “excluding” to “without”.
+4. Upload up to 100 JPG or PNG files to replace the sample gallery. Uploaded images are indexed in the current session. Clear the uploads to restore COCO128.
+
+## How it works
+
+[PyTorch](https://pytorch.org/) runs the pretrained CLIP encoders without fine-tuning. Image and text vectors are normalized to unit length in a shared 512-dimensional space. Each text prompt starts with “a photo of”. [FAISS](https://github.com/facebookresearch/faiss) IndexFlatIP performs exact inner product search over the image vectors. Search costs O(Nd) for N images of dimension d.
+
+Let **P** encode the subject, **E** the excluded object, and **T** the subject *with* the unwanted object. The default weight **w** is 0.5.
+
+| Method | Query vector |
+|---|---|
+| Full sentence | Embedding of “a dog without a frisbee” |
+| Subject only | P |
+| Direct subtraction (Exclusion score in CSV) | P − wE |
+| Paired prompts | P + w(P − T) |
+
+The paired method uses the difference between “a dog” and “a dog with a frisbee” to estimate what to suppress. Adjusted scores combine cosine similarities. They cannot certify that an object is absent.
+
+## Reproduce the results
+
+In the activated environment, run the commands below. The benchmark overwrites both CSVs. The chart reads objects.csv. The tests verify all saved scores against the gallery annotations when coco128.zip is present.
+
+```bash
+python benchmark.py
+python chart.py
+python -m unittest -v
+```
+
+Each CSV row stores the top five zero-based IDs in alphabetically sorted image order. The app displays these IDs beside the filenames. A hit requires the subject label and no excluded label. Precision divides hits by five, recall divides hits by the number of relevant photos, and violation rate counts photos with the excluded label divided by five. Scores are averaged equally across queries.
+
+### Original pilot · excluding people
+
+[Eight queries](results.csv) use a car, motorcycle, airplane, truck, cat, dog, cup and dining table. Each excludes people.
+
+| Method | Precision@5 | Recall@5 | Violation rate@5 |
+|---|---:|---:|---:|
+| Full sentence | 47.50% | 56.71% | 30.00% |
+| Subject only | 47.50% | 55.67% | 25.00% |
+| Direct subtraction | 42.50% | 50.98% | 25.00% |
+| Paired prompts | 47.50% | 54.96% | 15.00% |
+
+Paired prompts were developed after seeing the first three pilot results. Both experiments reuse the same small gallery, many queries overlap, and missing annotations count as absence. For the airplane query, a photo of a toilet enters the paired top five. The next validation step would use a separate collection with independently labelled queries.
+
+Independent, AI-assisted project inspired by [IIT Delhi’s project list, #13](https://col7364iitd.github.io/projects/). Tested on Python 3.12, PyTorch 2.8 CPU, Transformers 4.52.4 and FAISS CPU 1.16.1. The model and gallery are downloaded from their providers.
